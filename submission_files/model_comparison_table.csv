@@ -1,0 +1,4 @@
+Model,Precision,Recall,AUC
+Rule Engine,0.2759,0.381,
+LightGBM,0.25,0.1905,0.5494
+Logistic Regression,0.1,0.0476,0.4008

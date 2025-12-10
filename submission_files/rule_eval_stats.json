@@ -1,0 +1,14 @@
+{
+  "rule_precision": 0.2759,
+  "rule_recall": 0.381,
+  "rule_confusion_matrix": [
+    [
+      58,
+      21
+    ],
+    [
+      13,
+      8
+    ]
+  ]
+}

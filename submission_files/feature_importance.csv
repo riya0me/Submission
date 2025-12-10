@@ -1,0 +1,14 @@
+feature,imp_mean
+utilisation_pct,36.87203407287598
+min_due_paid_freq,21.585233449935913
+recent_spend_change_pct,20.002820014953613
+merchant_mix_index,11.67399594783783
+avg_payment_ratio_norm,6.90804603099823
+credit_limit,1.887243038415909
+cash_withdrawal_pct,1.8711155772209167
+low_min_due_freq_flag,0.11714279651641846
+low_payment_flag,0.0
+recent_spend_big_drop,0.0
+high_util_flag,0.0
+merchant_risk_flag,0.0
+cash_high_flag,0.0

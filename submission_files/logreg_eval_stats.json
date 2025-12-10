@@ -1,0 +1,16 @@
+{
+  "chosen_threshold_lr": 0.40151981773993795,
+  "lr_precision": 0.1,
+  "lr_recall": 0.0476,
+  "lr_confusion_matrix": [
+    [
+      70,
+      9
+    ],
+    [
+      20,
+      1
+    ]
+  ],
+  "lr_oof_auc": 0.4008
+}

@@ -1,0 +1,14 @@
+feature,coef_mean
+merchant_risk_flag,0.35245030895224055
+recent_spend_big_drop,0.2080521888286828
+credit_limit,0.03881045798061491
+low_payment_flag,0.0
+cash_high_flag,0.0
+cash_withdrawal_pct,-0.05364031395955051
+utilisation_pct,-0.0723679897086521
+high_util_flag,-0.1314193218495892
+low_min_due_freq_flag,-0.17005351830760923
+avg_payment_ratio_norm,-0.20743596106921913
+recent_spend_change_pct,-0.22065955875588159
+merchant_mix_index,-0.25010594643489403
+min_due_paid_freq,-0.4562202085030118
